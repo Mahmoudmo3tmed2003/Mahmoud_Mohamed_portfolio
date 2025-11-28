@@ -1,0 +1,203 @@
+/* الألوان والمتغيرات */
+:root {
+    --color-accent: #00FFFF; /* فيروزي */
+    --color-text-light: #F0F0F0;
+    --color-card-bg: #2C2F33;
+    --color-border: #00FFFF;
+}
+
+/* التنسيق الأساسي (لتطبيق الخلفية الشفافة) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    direction: rtl;
+    
+    /* ***** تم التعديل هنا: تغيير .png إلى .jpg لضمان ظهور الخلفية ***** */
+    background-image: url('Gemini_Generated_Image_tqvptxtqvptxtqvp.jpg'); 
+    
+    background-size: cover;          
+    background-position: center;     
+    background-attachment: fixed;    
+
+    background-color: #121212; 
+}
+
+/* ------------------------------------------- */
+/* تأثير Glassmorphism المخصص (الشفافية) */
+/* ------------------------------------------- */
+.custom-glass-card {
+    background-color: rgba(44, 47, 51, 0.4); 
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px); 
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 255, 255, 0.3); 
+    transition: all 0.3s ease-in-out;
+}
+
+/* تأثير الإطار المضيء عند الوقوف (Hover) لجميع الكروت */
+.custom-glass-card:hover {
+    border-color: var(--color-accent);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5), 0 0 15px rgba(0, 255, 255, 0.7); 
+}
+
+/* تحسين الهيدر (Navbar) */
+.custom-glass-nav {
+    background-color: rgba(44, 47, 51, 0.55); 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: none; 
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--color-accent); 
+}
+
+/* ------------------------------------------- */
+/* تأثير الصورة الشخصية (الوميض والتكبير) - تم تعزيزه */
+/* ------------------------------------------- */
+.hero-image-glowing-effect {
+    /* تم زيادة قوة الوميض الأساسي */
+    box-shadow: 0 0 15px var(--color-accent), 0 0 30px rgba(0, 255, 255, 0.6);
+    transition: all 0.5s ease-in-out; 
+}
+
+.hero-image-glowing-effect:hover {
+    transform: scale(1.1); /* تم زيادة التكبير عند الوقوف */
+    /* تم زيادة قوة الوميض عند الوقوف */
+    box-shadow: 0 0 30px var(--color-accent), 0 0 60px rgba(0, 255, 255, 1); 
+}
+
+/* ------------------------------------------- */
+/* قسم المهارات (Skills) والقسم الجديد للتواصل (Contact) - التخطيط الشبكي */
+/* ------------------------------------------- */
+.skills-grid-custom {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+    gap: 20px;
+    max-width: 900px; 
+    margin: 0 auto;
+}
+
+.skill-card-small, .contact-card {
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    padding: 20px 10px; 
+    height: 120px; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+}
+
+.skill-card-small:hover {
+    transform: scale(1.05);
+}
+
+/* تنسيق روابط التواصل داخل الكروت (لإلغاء خاصية التحويل) */
+.contact-card .social-link {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-card .social-link:hover {
+    /* تعطيل التحويل عند الوقوف على اللينك لجعله يتبع تحويل الكارد نفسه */
+    transform: none; 
+}
+
+/* ------------------------------------------- */
+/* قسم المشاريع (3 ديفات مستطيلة واقفة) */
+/* ------------------------------------------- */
+.projects-grid-custom {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.project-card-tall {
+    border-left: 5px solid var(--color-accent);
+    padding: 25px;
+    min-height: 350px; 
+    display: flex;
+    flex-direction: column; 
+}
+
+.project-card-tall h3 {
+    font-size: 1.6rem;
+    color: var(--color-accent);
+    margin-bottom: 10px;
+}
+
+.project-card-tall p {
+    margin-bottom: 15px;
+    flex-grow: 1; 
+}
+
+.project-card-tall:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* ------------------------------------------- */
+/* التنسيقات الأخرى والروابط */
+/* ------------------------------------------- */
+.main-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--color-accent);
+    color: #121212; 
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.main-btn:hover {
+    background-color: #00cccc;
+    box-shadow: 0 0 15px var(--color-accent);
+}
+
+.link-btn {
+    display: inline-block;
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+.link-btn i {
+    margin-right: 5px;
+}
+
+.social-link {
+    text-decoration: none;
+    color: var(--color-text-light);
+    transition: transform 0.3s, color 0.3s;
+}
+
+/* ألوان الأيقونات */
+.icon-python { color: #306998; }
+.icon-sql { color: #f29111; }
+.icon-powerbi { color: #f2c811; }
+.icon-excel { color: #107c41; }
+
+/* اللون الرسمي لجيميل (لأقرب أيقونة خطية) */
+.icon-gmail-color {
+    color: #EA4335; 
+}
+
+/* اللون الرسمي لفيسبوك */
+.icon-facebook-color {
+    color: #1877F2; 
+}
